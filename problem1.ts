@@ -1,0 +1,16 @@
+// Problem 1: Swap Two Variables  [Easy]
+// Description: Write a function that swaps the values of two variables without using a third variable.
+// Example:
+// Input: a = 5, b = 10Output: a = 10, b = 5
+// Hint: Try using destructuring or arithmetic operators.
+
+let a:number = 5;
+let b:number = 10;
+
+b = b-a;
+a= b+a;
+
+
+
+
+console.log(a, b);
