@@ -5,8 +5,24 @@
 // Hint: Use Math.max() or if-else conditions.
 
 const findLargeNumber = (a:number, b:number, c:number)=>{
+    if(a===undefined|| b=== undefined|| c===undefined){
+        return
+    }
     const large = Math.max(a,b,c);
     return large;
 }
 
-console.log(findLargeNumber(2,5,4));
+
+
+const large = (...a:number[])=>{
+    if(a.length === 0){
+        return;
+    }
+    console.log(a);
+    const large = Math.max(...a);
+    return large;
+
+}
+
+
+
