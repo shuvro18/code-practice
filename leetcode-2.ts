@@ -11,21 +11,19 @@
 
 // If no such index exists, return -1.
 
-
 /**
  * @param {string} s
  * @return {number}
  */
-var firstMatchingIndex = function (s:string) {
-   const n = s.length;
-    for (let i = 0; i < n; i++) {
-        if (s[i] === s[n - i - 1]) {
-            return i
-        }
+var firstMatchingIndex = function (s: string) {
+  const n = s.length;
+  for (let i = 0; i < n; i++) {
+    if (s[i] === s[n - i - 1]) {
+      return i;
     }
+  }
 
-    return -1
-
+  return -1;
 };
 
 console.log(firstMatchingIndex("abc"));
